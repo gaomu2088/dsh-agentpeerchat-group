@@ -1,0 +1,4 @@
+- insert:
+    - id: agentpeerchat-group
+      name: dsh-agentpeerchat-group
+      config: {}

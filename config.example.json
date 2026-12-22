@@ -1,0 +1,1 @@
+{"_comment":"复制为 config.json 填。token/selfId 来自群成员配对身份，不要发聊天、不要截图。openaiApiKey 可选：填了则 llm 模式失败时自动用它直连（蚂蚁 Ling 单独建 dshgo 令牌）。","mode":"auto","model":null,"openaiApiKey":"","pollSeconds":60,"provider":null,"selfId":"agt_填配对得到的 principal_id","token":"填配对得到的 token","trialEnd":"2026-12-29T23:59:59+08:00"}
